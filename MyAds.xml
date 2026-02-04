@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		<ImageUrl>images/ac.jpg</ImageUrl>
+		<NavigateUrl>http://www.example1.com</NavigateUrl>
+		<AlternateText>Advertisement for Example 1</AlternateText>
+		<Keyword>example1</Keyword>
+		<Impressions>80</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>images/b.jpg</ImageUrl>
+		<NavigateUrl>http://www.example2.com</NavigateUrl>
+		<AlternateText>Advertisement for Example 2</AlternateText>
+		<Keyword>example2</Keyword>
+		<Impressions>40</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>images/bk.jpg</ImageUrl>
+		<NavigateUrl>http://www.example1.com</NavigateUrl>
+		<AlternateText>Advertisement for Example 1</AlternateText>
+		<Keyword>example1</Keyword>
+		<Impressions>80</Impressions>
+	</Ad>
+	<Ad>
+		<ImageUrl>images/fan.jpg</ImageUrl>
+		<NavigateUrl>http://www.example2.com</NavigateUrl>
+		<AlternateText>Advertisement for Example 2</AlternateText>
+		<Keyword>example2</Keyword>
+		<Impressions>40</Impressions>
+	</Ad>
+	<!-- Add more <Ad> elements as needed -->
+</Advertisements>
